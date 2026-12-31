@@ -1,0 +1,23 @@
+{
+ "youtube": {
+  "title": "MotoGP bikes lean past 60°. Why don't they fall?",
+  "description": "MotoGP bikes lean past 60 degrees, and in 2017 Marc Márquez saved a front-end slide at 64 degrees with his elbow and knee. Here's why bikes lean, and what the rider does about it.\n\nSources:\n- Valencia, 12 Nov 2017, Turn 1: 153 km/h, 64° of lean, front wheel slid about 50 m, elbow and knee down (MotoGP.com): https://www.motogp.com/en/news/2017/11/21/marquez-save-of-the-century-sliding-at-153km-h/247212\n- Márquez on the save: \"I used my elbow and knee as a lever\" (Crash.net): https://www.crash.net/motogp/news/887590/1/marc-marquez-save\n- Slick tyres with no tread, riders hanging off the inside to shift weight (MotoGP.com): https://www.motogp.com/en/news/2023/05/08/how-do-motogp-riders-corner-so-fast/1088112\n- In theory, cornering force = tan(lean angle) x weight, so about 2x at 64° (idealised model): https://cornerspeedapp.com/blog/understanding-lean-angle\n\nNarration: AI voice. Animation: original 3D.\n\n#Shorts #MotoGP #Physics #Engineering #HowItWorks",
+  "tags": [
+   "how it works",
+   "explained",
+   "science",
+   "engineering",
+   "shorts",
+   "motogp",
+   "lean angle",
+   "motorcycle physics"
+  ],
+  "category": "Education"
+ },
+ "instagram": {
+  "caption": "This MotoGP bike leans past 60°, and the rider's elbow scrapes the track 🏍️\n\nA bike can't steer like a car. It tips into the corner so gravity balances the turn, on slick tyres with no tread. The rider hangs off the inside so the bike stays more upright.\nAt Valencia in 2017, Márquez saved a front-end slide at 64° with his elbow and knee.\n\nBike or rider: who does the leaning? Tell me below 👇\n\n#MotoGP #Physics #Engineering #HowItWorks #Motorcycle"
+ },
+ "pinned_comment": "Detail that didn't fit: Márquez's reported lean-angle record is 66°, set in practice at the Sachsenring in July 2019 (Motorsport Magazine: https://www.motorsportmagazine.com/articles/motorcycles/motogp/2019-motogp-german-grand-prix-m-rquezs-latest-record-66-degrees-lean/). So who does the leaning: the bike or the rider? Tell me below.",
+ "post_at_local": "2026-12-31 19:05",
+ "timezone": "Asia/Kolkata"
+}
